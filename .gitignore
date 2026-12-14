@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.env
+.env.local
+server/uploads/*
+!server/uploads/.gitkeep
+*.log
+.DS_Store
+coverage/
+
+.vercel
+.env*
+
+# Added before publishing: dependencies, build output, secrets, logs
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.venv/
+venv/
+__pycache__/
